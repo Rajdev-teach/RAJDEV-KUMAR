@@ -86,6 +86,19 @@ Microsoft Office Suite · Google Workspace · NX · IoT Systems · Microcontroll
 
 ---
 
+## Featured Master's and Technical Projects
+
+| Project | Focus | Explore |
+|---|---|---|
+| AccessShop | Collaborative master's capstone, inclusive shopping concept only | [Concept showcase](https://accessshop-portfolio-rajdev-kumars-projects-115af9d4.vercel.app) |
+| BMW Global Sales Analytics | Team 18 academic business intelligence project; academic dataset | [GitHub](https://github.com/Rajdev-teach/bmw-global-sales-analytics) · [Dashboard](https://bmw-global-sales-analytics.vercel.app) |
+| Industrial Safety Sentinel | IoT and industrial safety analytics | [GitHub](https://github.com/Rajdev-teach/industrial-safety-sentinel) |
+| Manufacturing Maintenance RAG | Maintenance knowledge and information retrieval | [GitHub](https://github.com/Rajdev-teach/manufacturing-maintenance-rag) |
+| KYC Document Risk Analyzer | Document analytics | [GitHub](https://github.com/Rajdev-teach/kyc-document-risk-analyzer) |
+| College Labs | Central index of coursework and ETL labs | [Explore](https://github.com/Rajdev-teach/Rajdev-teach/tree/main/college-labs) |
+
+---
+
 ## 🚀 Projects
 
 ### 🤖 Voice-Controlled Car — IoT Sensor Data Analysis
